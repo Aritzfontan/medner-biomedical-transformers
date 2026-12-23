@@ -36,6 +36,9 @@ An **individual end-to-end NLP project** fine-tuning and benchmarking general an
 
 ![Training vs Validation Loss](assets/loss_curve.png)
 
+## Technical Report
+The full 5-page technical report detailing the methodology, UMLS semantic mappings, and error analysis is available in Basque: [Full Report (PDF, Basque)](docs/MedNER_report_eu.pdf).
+
 ## Tech Stack
 - **NLP & Deep Learning:** Python, PyTorch, HuggingFace `transformers`, `datasets`, `evaluate`, `seqeval`
 
